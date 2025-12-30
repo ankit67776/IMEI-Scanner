@@ -1,0 +1,34 @@
+# Android/IntelliJ
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+
+# Build
+/build
+**/build/
+
+# Gradle wrapper
+/gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin/Java
+*.class
+*.log
+
+# Android Studio captures
+captures/
+
+# Generated files
+app/**/generated/
+**/generated/
+
+# Signing files (keep these out of git)
+*.jks
+*.keystore
+app/keystore.properties
+
+# Misc
+.navigation/
+.externalNativeBuild
+.cxx
